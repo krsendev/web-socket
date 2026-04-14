@@ -1,0 +1,1766 @@
+[
+    {
+        "Area": "468.0",
+        "Capital": "Andorra la Vella",
+        "Country": "Andorra",
+        "Population": "84000",
+        "id": 1
+    },
+    {
+        "Area": "82880.0",
+        "Capital": "Abu Dhabi",
+        "Country": "United Arab Emirates",
+        "Population": "4975593",
+        "id": 2
+    },
+    {
+        "Area": "647500.0",
+        "Capital": "Kabul",
+        "Country": "Afghanistan",
+        "Population": "29121286",
+        "id": 3
+    },
+    {
+        "Area": "443.0",
+        "Capital": "St. John's",
+        "Country": "Antigua and Barbuda",
+        "Population": "86754",
+        "id": 4
+    },
+    {
+        "Area": "102.0",
+        "Capital": "The Valley",
+        "Country": "Anguilla",
+        "Population": "13254",
+        "id": 5
+    },
+    {
+        "Area": "28748.0",
+        "Capital": "Tirana",
+        "Country": "Albania",
+        "Population": "2986952",
+        "id": 6
+    },
+    {
+        "Area": "29800.0",
+        "Capital": "Yerevan",
+        "Country": "Armenia",
+        "Population": "2968000",
+        "id": 7
+    },
+    {
+        "Area": "1246700.0",
+        "Capital": "Luanda",
+        "Country": "Angola",
+        "Population": "13068161",
+        "id": 8
+    },
+    {
+        "Area": "1.4E7",
+        "Capital": "None",
+        "Country": "Antarctica",
+        "Population": "0",
+        "id": 9
+    },
+    {
+        "Area": "2766890.0",
+        "Capital": "Buenos Aires",
+        "Country": "Argentina",
+        "Population": "41343201",
+        "id": 10
+    },
+    {
+        "Area": "199.0",
+        "Capital": "Pago Pago",
+        "Country": "American Samoa",
+        "Population": "57881",
+        "id": 11
+    },
+    {
+        "Area": "83858.0",
+        "Capital": "Vienna",
+        "Country": "Austria",
+        "Population": "8205000",
+        "id": 12
+    },
+    {
+        "Area": "7686850.0",
+        "Capital": "Canberra",
+        "Country": "Australia",
+        "Population": "21515754",
+        "id": 13
+    },
+    {
+        "Area": "193.0",
+        "Capital": "Oranjestad",
+        "Country": "Aruba",
+        "Population": "71566",
+        "id": 14
+    },
+    {
+        "Area": "1580.0",
+        "Capital": "Mariehamn",
+        "Country": "\u00c5land",
+        "Population": "26711",
+        "id": 15
+    },
+    {
+        "Area": "86600.0",
+        "Capital": "Baku",
+        "Country": "Azerbaijan",
+        "Population": "8303512",
+        "id": 16
+    },
+    {
+        "Area": "51129.0",
+        "Capital": "Sarajevo",
+        "Country": "Bosnia and Herzegovina",
+        "Population": "4590000",
+        "id": 17
+    },
+    {
+        "Area": "431.0",
+        "Capital": "Bridgetown",
+        "Country": "Barbados",
+        "Population": "285653",
+        "id": 18
+    },
+    {
+        "Area": "144000.0",
+        "Capital": "Dhaka",
+        "Country": "Bangladesh",
+        "Population": "156118464",
+        "id": 19
+    },
+    {
+        "Area": "30510.0",
+        "Capital": "Brussels",
+        "Country": "Belgium",
+        "Population": "10403000",
+        "id": 20
+    },
+    {
+        "Area": "274200.0",
+        "Capital": "Ouagadougou",
+        "Country": "Burkina Faso",
+        "Population": "16241811",
+        "id": 21
+    },
+    {
+        "Area": "110910.0",
+        "Capital": "Sofia",
+        "Country": "Bulgaria",
+        "Population": "7148785",
+        "id": 22
+    },
+    {
+        "Area": "665.0",
+        "Capital": "Manama",
+        "Country": "Bahrain",
+        "Population": "738004",
+        "id": 23
+    },
+    {
+        "Area": "27830.0",
+        "Capital": "Bujumbura",
+        "Country": "Burundi",
+        "Population": "9863117",
+        "id": 24
+    },
+    {
+        "Area": "112620.0",
+        "Capital": "Porto-Novo",
+        "Country": "Benin",
+        "Population": "9056010",
+        "id": 25
+    },
+    {
+        "Area": "21.0",
+        "Capital": "Gustavia",
+        "Country": "Saint Barth\u00e9lemy",
+        "Population": "8450",
+        "id": 26
+    },
+    {
+        "Area": "53.0",
+        "Capital": "Hamilton",
+        "Country": "Bermuda",
+        "Population": "65365",
+        "id": 27
+    },
+    {
+        "Area": "5770.0",
+        "Capital": "Bandar Seri Begawan",
+        "Country": "Brunei",
+        "Population": "395027",
+        "id": 28
+    },
+    {
+        "Area": "1098580.0",
+        "Capital": "Sucre",
+        "Country": "Bolivia",
+        "Population": "9947418",
+        "id": 29
+    },
+    {
+        "Area": "328.0",
+        "Capital": "Kralendijk",
+        "Country": "Bonaire",
+        "Population": "18012",
+        "id": 30
+    },
+    {
+        "Area": "8511965.0",
+        "Capital": "Bras\u00edlia",
+        "Country": "Brazil",
+        "Population": "201103330",
+        "id": 31
+    },
+    {
+        "Area": "13940.0",
+        "Capital": "Nassau",
+        "Country": "Bahamas",
+        "Population": "301790",
+        "id": 32
+    },
+    {
+        "Area": "47000.0",
+        "Capital": "Thimphu",
+        "Country": "Bhutan",
+        "Population": "699847",
+        "id": 33
+    },
+    {
+        "Area": "49.0",
+        "Capital": "None",
+        "Country": "Bouvet Island",
+        "Population": "0",
+        "id": 34
+    },
+    {
+        "Area": "600370.0",
+        "Capital": "Gaborone",
+        "Country": "Botswana",
+        "Population": "2029307",
+        "id": 35
+    },
+    {
+        "Area": "207600.0",
+        "Capital": "Minsk",
+        "Country": "Belarus",
+        "Population": "9685000",
+        "id": 36
+    },
+    {
+        "Area": "22966.0",
+        "Capital": "Belmopan",
+        "Country": "Belize",
+        "Population": "314522",
+        "id": 37
+    },
+    {
+        "Area": "9984670.0",
+        "Capital": "Ottawa",
+        "Country": "Canada",
+        "Population": "33679000",
+        "id": 38
+    },
+    {
+        "Area": "14.0",
+        "Capital": "West Island",
+        "Country": "Cocos [Keeling] Islands",
+        "Population": "628",
+        "id": 39
+    },
+    {
+        "Area": "2345410.0",
+        "Capital": "Kinshasa",
+        "Country": "Democratic Republic of the Congo",
+        "Population": "70916439",
+        "id": 40
+    },
+    {
+        "Area": "622984.0",
+        "Capital": "Bangui",
+        "Country": "Central African Republic",
+        "Population": "4844927",
+        "id": 41
+    },
+    {
+        "Area": "342000.0",
+        "Capital": "Brazzaville",
+        "Country": "Republic of the Congo",
+        "Population": "3039126",
+        "id": 42
+    },
+    {
+        "Area": "41290.0",
+        "Capital": "Bern",
+        "Country": "Switzerland",
+        "Population": "7581000",
+        "id": 43
+    },
+    {
+        "Area": "322460.0",
+        "Capital": "Yamoussoukro",
+        "Country": "Ivory Coast",
+        "Population": "21058798",
+        "id": 44
+    },
+    {
+        "Area": "240.0",
+        "Capital": "Avarua",
+        "Country": "Cook Islands",
+        "Population": "21388",
+        "id": 45
+    },
+    {
+        "Area": "756950.0",
+        "Capital": "Santiago",
+        "Country": "Chile",
+        "Population": "16746491",
+        "id": 46
+    },
+    {
+        "Area": "475440.0",
+        "Capital": "Yaound\u00e9",
+        "Country": "Cameroon",
+        "Population": "19294149",
+        "id": 47
+    },
+    {
+        "Area": "9596960.0",
+        "Capital": "Beijing",
+        "Country": "China",
+        "Population": "1330044000",
+        "id": 48
+    },
+    {
+        "Area": "1138910.0",
+        "Capital": "Bogot\u00e1",
+        "Country": "Colombia",
+        "Population": "47790000",
+        "id": 49
+    },
+    {
+        "Area": "51100.0",
+        "Capital": "San Jos\u00e9",
+        "Country": "Costa Rica",
+        "Population": "4516220",
+        "id": 50
+    },
+    {
+        "Area": "110860.0",
+        "Capital": "Havana",
+        "Country": "Cuba",
+        "Population": "11423000",
+        "id": 51
+    },
+    {
+        "Area": "4033.0",
+        "Capital": "Praia",
+        "Country": "Cape Verde",
+        "Population": "508659",
+        "id": 52
+    },
+    {
+        "Area": "444.0",
+        "Capital": "Willemstad",
+        "Country": "Curacao",
+        "Population": "141766",
+        "id": 53
+    },
+    {
+        "Area": "135.0",
+        "Capital": "Flying Fish Cove",
+        "Country": "Christmas Island",
+        "Population": "1500",
+        "id": 54
+    },
+    {
+        "Area": "9250.0",
+        "Capital": "Nicosia",
+        "Country": "Cyprus",
+        "Population": "1102677",
+        "id": 55
+    },
+    {
+        "Area": "78866.0",
+        "Capital": "Prague",
+        "Country": "Czech Republic",
+        "Population": "10476000",
+        "id": 56
+    },
+    {
+        "Area": "357021.0",
+        "Capital": "Berlin",
+        "Country": "Germany",
+        "Population": "81802257",
+        "id": 57
+    },
+    {
+        "Area": "23000.0",
+        "Capital": "Djibouti",
+        "Country": "Djibouti",
+        "Population": "740528",
+        "id": 58
+    },
+    {
+        "Area": "43094.0",
+        "Capital": "Copenhagen",
+        "Country": "Denmark",
+        "Population": "5484000",
+        "id": 59
+    },
+    {
+        "Area": "754.0",
+        "Capital": "Roseau",
+        "Country": "Dominica",
+        "Population": "72813",
+        "id": 60
+    },
+    {
+        "Area": "48730.0",
+        "Capital": "Santo Domingo",
+        "Country": "Dominican Republic",
+        "Population": "9823821",
+        "id": 61
+    },
+    {
+        "Area": "2381740.0",
+        "Capital": "Algiers",
+        "Country": "Algeria",
+        "Population": "34586184",
+        "id": 62
+    },
+    {
+        "Area": "283560.0",
+        "Capital": "Quito",
+        "Country": "Ecuador",
+        "Population": "14790608",
+        "id": 63
+    },
+    {
+        "Area": "45226.0",
+        "Capital": "Tallinn",
+        "Country": "Estonia",
+        "Population": "1291170",
+        "id": 64
+    },
+    {
+        "Area": "1001450.0",
+        "Capital": "Cairo",
+        "Country": "Egypt",
+        "Population": "80471869",
+        "id": 65
+    },
+    {
+        "Area": "266000.0",
+        "Capital": "La\u00e2youne / El Aai\u00fan",
+        "Country": "Western Sahara",
+        "Population": "273008",
+        "id": 66
+    },
+    {
+        "Area": "121320.0",
+        "Capital": "Asmara",
+        "Country": "Eritrea",
+        "Population": "5792984",
+        "id": 67
+    },
+    {
+        "Area": "504782.0",
+        "Capital": "Madrid",
+        "Country": "Spain",
+        "Population": "46505963",
+        "id": 68
+    },
+    {
+        "Area": "1127127.0",
+        "Capital": "Addis Ababa",
+        "Country": "Ethiopia",
+        "Population": "88013491",
+        "id": 69
+    },
+    {
+        "Area": "337030.0",
+        "Capital": "Helsinki",
+        "Country": "Finland",
+        "Population": "5244000",
+        "id": 70
+    },
+    {
+        "Area": "18270.0",
+        "Capital": "Suva",
+        "Country": "Fiji",
+        "Population": "875983",
+        "id": 71
+    },
+    {
+        "Area": "12173.0",
+        "Capital": "Stanley",
+        "Country": "Falkland Islands",
+        "Population": "2638",
+        "id": 72
+    },
+    {
+        "Area": "702.0",
+        "Capital": "Palikir",
+        "Country": "Micronesia",
+        "Population": "107708",
+        "id": 73
+    },
+    {
+        "Area": "1399.0",
+        "Capital": "T\u00f3rshavn",
+        "Country": "Faroe Islands",
+        "Population": "48228",
+        "id": 74
+    },
+    {
+        "Area": "547030.0",
+        "Capital": "Paris",
+        "Country": "France",
+        "Population": "64768389",
+        "id": 75
+    },
+    {
+        "Area": "267667.0",
+        "Capital": "Libreville",
+        "Country": "Gabon",
+        "Population": "1545255",
+        "id": 76
+    },
+    {
+        "Area": "244820.0",
+        "Capital": "London",
+        "Country": "United Kingdom",
+        "Population": "62348447",
+        "id": 77
+    },
+    {
+        "Area": "344.0",
+        "Capital": "St. George's",
+        "Country": "Grenada",
+        "Population": "107818",
+        "id": 78
+    },
+    {
+        "Area": "69700.0",
+        "Capital": "Tbilisi",
+        "Country": "Georgia",
+        "Population": "4630000",
+        "id": 79
+    },
+    {
+        "Area": "91000.0",
+        "Capital": "Cayenne",
+        "Country": "French Guiana",
+        "Population": "195506",
+        "id": 80
+    },
+    {
+        "Area": "78.0",
+        "Capital": "St Peter Port",
+        "Country": "Guernsey",
+        "Population": "65228",
+        "id": 81
+    },
+    {
+        "Area": "239460.0",
+        "Capital": "Accra",
+        "Country": "Ghana",
+        "Population": "24339838",
+        "id": 82
+    },
+    {
+        "Area": "6.5",
+        "Capital": "Gibraltar",
+        "Country": "Gibraltar",
+        "Population": "27884",
+        "id": 83
+    },
+    {
+        "Area": "2166086.0",
+        "Capital": "Nuuk",
+        "Country": "Greenland",
+        "Population": "56375",
+        "id": 84
+    },
+    {
+        "Area": "11300.0",
+        "Capital": "Bathurst",
+        "Country": "Gambia",
+        "Population": "1593256",
+        "id": 85
+    },
+    {
+        "Area": "245857.0",
+        "Capital": "Conakry",
+        "Country": "Guinea",
+        "Population": "10324025",
+        "id": 86
+    },
+    {
+        "Area": "1780.0",
+        "Capital": "Basse-Terre",
+        "Country": "Guadeloupe",
+        "Population": "443000",
+        "id": 87
+    },
+    {
+        "Area": "28051.0",
+        "Capital": "Malabo",
+        "Country": "Equatorial Guinea",
+        "Population": "1014999",
+        "id": 88
+    },
+    {
+        "Area": "131940.0",
+        "Capital": "Athens",
+        "Country": "Greece",
+        "Population": "11000000",
+        "id": 89
+    },
+    {
+        "Area": "3903.0",
+        "Capital": "Grytviken",
+        "Country": "South Georgia and the South Sandwich Islands",
+        "Population": "30",
+        "id": 90
+    },
+    {
+        "Area": "108890.0",
+        "Capital": "Guatemala City",
+        "Country": "Guatemala",
+        "Population": "13550440",
+        "id": 91
+    },
+    {
+        "Area": "549.0",
+        "Capital": "Hag\u00e5t\u00f1a",
+        "Country": "Guam",
+        "Population": "159358",
+        "id": 92
+    },
+    {
+        "Area": "36120.0",
+        "Capital": "Bissau",
+        "Country": "Guinea-Bissau",
+        "Population": "1565126",
+        "id": 93
+    },
+    {
+        "Area": "214970.0",
+        "Capital": "Georgetown",
+        "Country": "Guyana",
+        "Population": "748486",
+        "id": 94
+    },
+    {
+        "Area": "1092.0",
+        "Capital": "Hong Kong",
+        "Country": "Hong Kong",
+        "Population": "6898686",
+        "id": 95
+    },
+    {
+        "Area": "412.0",
+        "Capital": "None",
+        "Country": "Heard Island and McDonald Islands",
+        "Population": "0",
+        "id": 96
+    },
+    {
+        "Area": "112090.0",
+        "Capital": "Tegucigalpa",
+        "Country": "Honduras",
+        "Population": "7989415",
+        "id": 97
+    },
+    {
+        "Area": "56542.0",
+        "Capital": "Zagreb",
+        "Country": "Croatia",
+        "Population": "4491000",
+        "id": 98
+    },
+    {
+        "Area": "27750.0",
+        "Capital": "Port-au-Prince",
+        "Country": "Haiti",
+        "Population": "9648924",
+        "id": 99
+    },
+    {
+        "Area": "93030.0",
+        "Capital": "Budapest",
+        "Country": "Hungary",
+        "Population": "9982000",
+        "id": 100
+    },
+    {
+        "Area": "1919440.0",
+        "Capital": "Jakarta",
+        "Country": "Indonesia",
+        "Population": "242968342",
+        "id": 101
+    },
+    {
+        "Area": "70280.0",
+        "Capital": "Dublin",
+        "Country": "Ireland",
+        "Population": "4622917",
+        "id": 102
+    },
+    {
+        "Area": "20770.0",
+        "Capital": "None",
+        "Country": "Israel",
+        "Population": "7353985",
+        "id": 103
+    },
+    {
+        "Area": "572.0",
+        "Capital": "Douglas",
+        "Country": "Isle of Man",
+        "Population": "75049",
+        "id": 104
+    },
+    {
+        "Area": "3287590.0",
+        "Capital": "New Delhi",
+        "Country": "India",
+        "Population": "1173108018",
+        "id": 105
+    },
+    {
+        "Area": "60.0",
+        "Capital": "None",
+        "Country": "British Indian Ocean Territory",
+        "Population": "4000",
+        "id": 106
+    },
+    {
+        "Area": "437072.0",
+        "Capital": "Baghdad",
+        "Country": "Iraq",
+        "Population": "29671605",
+        "id": 107
+    },
+    {
+        "Area": "1648000.0",
+        "Capital": "Tehran",
+        "Country": "Iran",
+        "Population": "76923300",
+        "id": 108
+    },
+    {
+        "Area": "103000.0",
+        "Capital": "Reykjavik",
+        "Country": "Iceland",
+        "Population": "308910",
+        "id": 109
+    },
+    {
+        "Area": "301230.0",
+        "Capital": "Rome",
+        "Country": "Italy",
+        "Population": "60340328",
+        "id": 110
+    },
+    {
+        "Area": "116.0",
+        "Capital": "Saint Helier",
+        "Country": "Jersey",
+        "Population": "90812",
+        "id": 111
+    },
+    {
+        "Area": "10991.0",
+        "Capital": "Kingston",
+        "Country": "Jamaica",
+        "Population": "2847232",
+        "id": 112
+    },
+    {
+        "Area": "92300.0",
+        "Capital": "Amman",
+        "Country": "Jordan",
+        "Population": "6407085",
+        "id": 113
+    },
+    {
+        "Area": "377835.0",
+        "Capital": "Tokyo",
+        "Country": "Japan",
+        "Population": "127288000",
+        "id": 114
+    },
+    {
+        "Area": "582650.0",
+        "Capital": "Nairobi",
+        "Country": "Kenya",
+        "Population": "40046566",
+        "id": 115
+    },
+    {
+        "Area": "198500.0",
+        "Capital": "Bishkek",
+        "Country": "Kyrgyzstan",
+        "Population": "5776500",
+        "id": 116
+    },
+    {
+        "Area": "181040.0",
+        "Capital": "Phnom Penh",
+        "Country": "Cambodia",
+        "Population": "14453680",
+        "id": 117
+    },
+    {
+        "Area": "811.0",
+        "Capital": "Tarawa",
+        "Country": "Kiribati",
+        "Population": "92533",
+        "id": 118
+    },
+    {
+        "Area": "2170.0",
+        "Capital": "Moroni",
+        "Country": "Comoros",
+        "Population": "773407",
+        "id": 119
+    },
+    {
+        "Area": "261.0",
+        "Capital": "Basseterre",
+        "Country": "Saint Kitts and Nevis",
+        "Population": "51134",
+        "id": 120
+    },
+    {
+        "Area": "120540.0",
+        "Capital": "Pyongyang",
+        "Country": "North Korea",
+        "Population": "22912177",
+        "id": 121
+    },
+    {
+        "Area": "98480.0",
+        "Capital": "Seoul",
+        "Country": "South Korea",
+        "Population": "48422644",
+        "id": 122
+    },
+    {
+        "Area": "17820.0",
+        "Capital": "Kuwait City",
+        "Country": "Kuwait",
+        "Population": "2789132",
+        "id": 123
+    },
+    {
+        "Area": "262.0",
+        "Capital": "George Town",
+        "Country": "Cayman Islands",
+        "Population": "44270",
+        "id": 124
+    },
+    {
+        "Area": "2717300.0",
+        "Capital": "Astana",
+        "Country": "Kazakhstan",
+        "Population": "15340000",
+        "id": 125
+    },
+    {
+        "Area": "236800.0",
+        "Capital": "Vientiane",
+        "Country": "Laos",
+        "Population": "6368162",
+        "id": 126
+    },
+    {
+        "Area": "10400.0",
+        "Capital": "Beirut",
+        "Country": "Lebanon",
+        "Population": "4125247",
+        "id": 127
+    },
+    {
+        "Area": "616.0",
+        "Capital": "Castries",
+        "Country": "Saint Lucia",
+        "Population": "160922",
+        "id": 128
+    },
+    {
+        "Area": "160.0",
+        "Capital": "Vaduz",
+        "Country": "Liechtenstein",
+        "Population": "35000",
+        "id": 129
+    },
+    {
+        "Area": "65610.0",
+        "Capital": "Colombo",
+        "Country": "Sri Lanka",
+        "Population": "21513990",
+        "id": 130
+    },
+    {
+        "Area": "111370.0",
+        "Capital": "Monrovia",
+        "Country": "Liberia",
+        "Population": "3685076",
+        "id": 131
+    },
+    {
+        "Area": "30355.0",
+        "Capital": "Maseru",
+        "Country": "Lesotho",
+        "Population": "1919552",
+        "id": 132
+    },
+    {
+        "Area": "65200.0",
+        "Capital": "Vilnius",
+        "Country": "Lithuania",
+        "Population": "2944459",
+        "id": 133
+    },
+    {
+        "Area": "2586.0",
+        "Capital": "Luxembourg",
+        "Country": "Luxembourg",
+        "Population": "497538",
+        "id": 134
+    },
+    {
+        "Area": "64589.0",
+        "Capital": "Riga",
+        "Country": "Latvia",
+        "Population": "2217969",
+        "id": 135
+    },
+    {
+        "Area": "1759540.0",
+        "Capital": "Tripoli",
+        "Country": "Libya",
+        "Population": "6461454",
+        "id": 136
+    },
+    {
+        "Area": "446550.0",
+        "Capital": "Rabat",
+        "Country": "Morocco",
+        "Population": "31627428",
+        "id": 137
+    },
+    {
+        "Area": "1.95",
+        "Capital": "Monaco",
+        "Country": "Monaco",
+        "Population": "32965",
+        "id": 138
+    },
+    {
+        "Area": "33843.0",
+        "Capital": "Chi\u015fin\u0103u",
+        "Country": "Moldova",
+        "Population": "4324000",
+        "id": 139
+    },
+    {
+        "Area": "14026.0",
+        "Capital": "Podgorica",
+        "Country": "Montenegro",
+        "Population": "666730",
+        "id": 140
+    },
+    {
+        "Area": "53.0",
+        "Capital": "Marigot",
+        "Country": "Saint Martin",
+        "Population": "35925",
+        "id": 141
+    },
+    {
+        "Area": "587040.0",
+        "Capital": "Antananarivo",
+        "Country": "Madagascar",
+        "Population": "21281844",
+        "id": 142
+    },
+    {
+        "Area": "181.3",
+        "Capital": "Majuro",
+        "Country": "Marshall Islands",
+        "Population": "65859",
+        "id": 143
+    },
+    {
+        "Area": "25333.0",
+        "Capital": "Skopje",
+        "Country": "Macedonia",
+        "Population": "2062294",
+        "id": 144
+    },
+    {
+        "Area": "1240000.0",
+        "Capital": "Bamako",
+        "Country": "Mali",
+        "Population": "13796354",
+        "id": 145
+    },
+    {
+        "Area": "678500.0",
+        "Capital": "Naypyitaw",
+        "Country": "Myanmar [Burma]",
+        "Population": "53414374",
+        "id": 146
+    },
+    {
+        "Area": "1565000.0",
+        "Capital": "Ulan Bator",
+        "Country": "Mongolia",
+        "Population": "3086918",
+        "id": 147
+    },
+    {
+        "Area": "254.0",
+        "Capital": "Macao",
+        "Country": "Macao",
+        "Population": "449198",
+        "id": 148
+    },
+    {
+        "Area": "477.0",
+        "Capital": "Saipan",
+        "Country": "Northern Mariana Islands",
+        "Population": "53883",
+        "id": 149
+    },
+    {
+        "Area": "1100.0",
+        "Capital": "Fort-de-France",
+        "Country": "Martinique",
+        "Population": "432900",
+        "id": 150
+    },
+    {
+        "Area": "1030700.0",
+        "Capital": "Nouakchott",
+        "Country": "Mauritania",
+        "Population": "3205060",
+        "id": 151
+    },
+    {
+        "Area": "102.0",
+        "Capital": "Plymouth",
+        "Country": "Montserrat",
+        "Population": "9341",
+        "id": 152
+    },
+    {
+        "Area": "316.0",
+        "Capital": "Valletta",
+        "Country": "Malta",
+        "Population": "403000",
+        "id": 153
+    },
+    {
+        "Area": "2040.0",
+        "Capital": "Port Louis",
+        "Country": "Mauritius",
+        "Population": "1294104",
+        "id": 154
+    },
+    {
+        "Area": "300.0",
+        "Capital": "Mal\u00e9",
+        "Country": "Maldives",
+        "Population": "395650",
+        "id": 155
+    },
+    {
+        "Area": "118480.0",
+        "Capital": "Lilongwe",
+        "Country": "Malawi",
+        "Population": "15447500",
+        "id": 156
+    },
+    {
+        "Area": "1972550.0",
+        "Capital": "Mexico City",
+        "Country": "Mexico",
+        "Population": "112468855",
+        "id": 157
+    },
+    {
+        "Area": "329750.0",
+        "Capital": "Kuala Lumpur",
+        "Country": "Malaysia",
+        "Population": "28274729",
+        "id": 158
+    },
+    {
+        "Area": "801590.0",
+        "Capital": "Maputo",
+        "Country": "Mozambique",
+        "Population": "22061451",
+        "id": 159
+    },
+    {
+        "Area": "825418.0",
+        "Capital": "Windhoek",
+        "Country": "Namibia",
+        "Population": "2128471",
+        "id": 160
+    },
+    {
+        "Area": "19060.0",
+        "Capital": "Noumea",
+        "Country": "New Caledonia",
+        "Population": "216494",
+        "id": 161
+    },
+    {
+        "Area": "1267000.0",
+        "Capital": "Niamey",
+        "Country": "Niger",
+        "Population": "15878271",
+        "id": 162
+    },
+    {
+        "Area": "34.6",
+        "Capital": "Kingston",
+        "Country": "Norfolk Island",
+        "Population": "1828",
+        "id": 163
+    },
+    {
+        "Area": "923768.0",
+        "Capital": "Abuja",
+        "Country": "Nigeria",
+        "Population": "154000000",
+        "id": 164
+    },
+    {
+        "Area": "129494.0",
+        "Capital": "Managua",
+        "Country": "Nicaragua",
+        "Population": "5995928",
+        "id": 165
+    },
+    {
+        "Area": "41526.0",
+        "Capital": "Amsterdam",
+        "Country": "Netherlands",
+        "Population": "16645000",
+        "id": 166
+    },
+    {
+        "Area": "324220.0",
+        "Capital": "Oslo",
+        "Country": "Norway",
+        "Population": "5009150",
+        "id": 167
+    },
+    {
+        "Area": "140800.0",
+        "Capital": "Kathmandu",
+        "Country": "Nepal",
+        "Population": "28951852",
+        "id": 168
+    },
+    {
+        "Area": "21.0",
+        "Capital": "Yaren",
+        "Country": "Nauru",
+        "Population": "10065",
+        "id": 169
+    },
+    {
+        "Area": "260.0",
+        "Capital": "Alofi",
+        "Country": "Niue",
+        "Population": "2166",
+        "id": 170
+    },
+    {
+        "Area": "268680.0",
+        "Capital": "Wellington",
+        "Country": "New Zealand",
+        "Population": "4252277",
+        "id": 171
+    },
+    {
+        "Area": "212460.0",
+        "Capital": "Muscat",
+        "Country": "Oman",
+        "Population": "2967717",
+        "id": 172
+    },
+    {
+        "Area": "78200.0",
+        "Capital": "Panama City",
+        "Country": "Panama",
+        "Population": "3410676",
+        "id": 173
+    },
+    {
+        "Area": "1285220.0",
+        "Capital": "Lima",
+        "Country": "Peru",
+        "Population": "29907003",
+        "id": 174
+    },
+    {
+        "Area": "4167.0",
+        "Capital": "Papeete",
+        "Country": "French Polynesia",
+        "Population": "270485",
+        "id": 175
+    },
+    {
+        "Area": "462840.0",
+        "Capital": "Port Moresby",
+        "Country": "Papua New Guinea",
+        "Population": "6064515",
+        "id": 176
+    },
+    {
+        "Area": "300000.0",
+        "Capital": "Manila",
+        "Country": "Philippines",
+        "Population": "99900177",
+        "id": 177
+    },
+    {
+        "Area": "803940.0",
+        "Capital": "Islamabad",
+        "Country": "Pakistan",
+        "Population": "184404791",
+        "id": 178
+    },
+    {
+        "Area": "312685.0",
+        "Capital": "Warsaw",
+        "Country": "Poland",
+        "Population": "38500000",
+        "id": 179
+    },
+    {
+        "Area": "242.0",
+        "Capital": "Saint-Pierre",
+        "Country": "Saint Pierre and Miquelon",
+        "Population": "7012",
+        "id": 180
+    },
+    {
+        "Area": "47.0",
+        "Capital": "Adamstown",
+        "Country": "Pitcairn Islands",
+        "Population": "46",
+        "id": 181
+    },
+    {
+        "Area": "9104.0",
+        "Capital": "San Juan",
+        "Country": "Puerto Rico",
+        "Population": "3916632",
+        "id": 182
+    },
+    {
+        "Area": "5970.0",
+        "Capital": "None",
+        "Country": "Palestine",
+        "Population": "3800000",
+        "id": 183
+    },
+    {
+        "Area": "92391.0",
+        "Capital": "Lisbon",
+        "Country": "Portugal",
+        "Population": "10676000",
+        "id": 184
+    },
+    {
+        "Area": "458.0",
+        "Capital": "Melekeok",
+        "Country": "Palau",
+        "Population": "19907",
+        "id": 185
+    },
+    {
+        "Area": "406750.0",
+        "Capital": "Asunci\u00f3n",
+        "Country": "Paraguay",
+        "Population": "6375830",
+        "id": 186
+    },
+    {
+        "Area": "11437.0",
+        "Capital": "Doha",
+        "Country": "Qatar",
+        "Population": "840926",
+        "id": 187
+    },
+    {
+        "Area": "2517.0",
+        "Capital": "Saint-Denis",
+        "Country": "R\u00e9union",
+        "Population": "776948",
+        "id": 188
+    },
+    {
+        "Area": "237500.0",
+        "Capital": "Bucharest",
+        "Country": "Romania",
+        "Population": "21959278",
+        "id": 189
+    },
+    {
+        "Area": "88361.0",
+        "Capital": "Belgrade",
+        "Country": "Serbia",
+        "Population": "7344847",
+        "id": 190
+    },
+    {
+        "Area": "1.71E7",
+        "Capital": "Moscow",
+        "Country": "Russia",
+        "Population": "140702000",
+        "id": 191
+    },
+    {
+        "Area": "26338.0",
+        "Capital": "Kigali",
+        "Country": "Rwanda",
+        "Population": "11055976",
+        "id": 192
+    },
+    {
+        "Area": "1960582.0",
+        "Capital": "Riyadh",
+        "Country": "Saudi Arabia",
+        "Population": "25731776",
+        "id": 193
+    },
+    {
+        "Area": "28450.0",
+        "Capital": "Honiara",
+        "Country": "Solomon Islands",
+        "Population": "559198",
+        "id": 194
+    },
+    {
+        "Area": "455.0",
+        "Capital": "Victoria",
+        "Country": "Seychelles",
+        "Population": "88340",
+        "id": 195
+    },
+    {
+        "Area": "1861484.0",
+        "Capital": "Khartoum",
+        "Country": "Sudan",
+        "Population": "35000000",
+        "id": 196
+    },
+    {
+        "Area": "449964.0",
+        "Capital": "Stockholm",
+        "Country": "Sweden",
+        "Population": "9828655",
+        "id": 197
+    },
+    {
+        "Area": "692.7",
+        "Capital": "Singapore",
+        "Country": "Singapore",
+        "Population": "4701069",
+        "id": 198
+    },
+    {
+        "Area": "410.0",
+        "Capital": "Jamestown",
+        "Country": "Saint Helena",
+        "Population": "7460",
+        "id": 199
+    },
+    {
+        "Area": "20273.0",
+        "Capital": "Ljubljana",
+        "Country": "Slovenia",
+        "Population": "2007000",
+        "id": 200
+    },
+    {
+        "Area": "62049.0",
+        "Capital": "Longyearbyen",
+        "Country": "Svalbard and Jan Mayen",
+        "Population": "2550",
+        "id": 201
+    },
+    {
+        "Area": "48845.0",
+        "Capital": "Bratislava",
+        "Country": "Slovakia",
+        "Population": "5455000",
+        "id": 202
+    },
+    {
+        "Area": "71740.0",
+        "Capital": "Freetown",
+        "Country": "Sierra Leone",
+        "Population": "5245695",
+        "id": 203
+    },
+    {
+        "Area": "61.2",
+        "Capital": "San Marino",
+        "Country": "San Marino",
+        "Population": "31477",
+        "id": 204
+    },
+    {
+        "Area": "196190.0",
+        "Capital": "Dakar",
+        "Country": "Senegal",
+        "Population": "12323252",
+        "id": 205
+    },
+    {
+        "Area": "637657.0",
+        "Capital": "Mogadishu",
+        "Country": "Somalia",
+        "Population": "10112453",
+        "id": 206
+    },
+    {
+        "Area": "163270.0",
+        "Capital": "Paramaribo",
+        "Country": "Suriname",
+        "Population": "492829",
+        "id": 207
+    },
+    {
+        "Area": "644329.0",
+        "Capital": "Juba",
+        "Country": "South Sudan",
+        "Population": "8260490",
+        "id": 208
+    },
+    {
+        "Area": "1001.0",
+        "Capital": "S\u00e3o Tom\u00e9",
+        "Country": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+        "Population": "175808",
+        "id": 209
+    },
+    {
+        "Area": "21040.0",
+        "Capital": "San Salvador",
+        "Country": "El Salvador",
+        "Population": "6052064",
+        "id": 210
+    },
+    {
+        "Area": "21.0",
+        "Capital": "Philipsburg",
+        "Country": "Sint Maarten",
+        "Population": "37429",
+        "id": 211
+    },
+    {
+        "Area": "185180.0",
+        "Capital": "Damascus",
+        "Country": "Syria",
+        "Population": "22198110",
+        "id": 212
+    },
+    {
+        "Area": "17363.0",
+        "Capital": "Mbabane",
+        "Country": "Swaziland",
+        "Population": "1354051",
+        "id": 213
+    },
+    {
+        "Area": "430.0",
+        "Capital": "Cockburn Town",
+        "Country": "Turks and Caicos Islands",
+        "Population": "20556",
+        "id": 214
+    },
+    {
+        "Area": "1284000.0",
+        "Capital": "N'Djamena",
+        "Country": "Chad",
+        "Population": "10543464",
+        "id": 215
+    },
+    {
+        "Area": "7829.0",
+        "Capital": "Port-aux-Fran\u00e7ais",
+        "Country": "French Southern Territories",
+        "Population": "140",
+        "id": 216
+    },
+    {
+        "Area": "56785.0",
+        "Capital": "Lom\u00e9",
+        "Country": "Togo",
+        "Population": "6587239",
+        "id": 217
+    },
+    {
+        "Area": "514000.0",
+        "Capital": "Bangkok",
+        "Country": "Thailand",
+        "Population": "67089500",
+        "id": 218
+    },
+    {
+        "Area": "143100.0",
+        "Capital": "Dushanbe",
+        "Country": "Tajikistan",
+        "Population": "7487489",
+        "id": 219
+    },
+    {
+        "Area": "10.0",
+        "Capital": "None",
+        "Country": "Tokelau",
+        "Population": "1466",
+        "id": 220
+    },
+    {
+        "Area": "15007.0",
+        "Capital": "Dili",
+        "Country": "East Timor",
+        "Population": "1154625",
+        "id": 221
+    },
+    {
+        "Area": "488100.0",
+        "Capital": "Ashgabat",
+        "Country": "Turkmenistan",
+        "Population": "4940916",
+        "id": 222
+    },
+    {
+        "Area": "163610.0",
+        "Capital": "Tunis",
+        "Country": "Tunisia",
+        "Population": "10589025",
+        "id": 223
+    },
+    {
+        "Area": "748.0",
+        "Capital": "Nuku'alofa",
+        "Country": "Tonga",
+        "Population": "122580",
+        "id": 224
+    },
+    {
+        "Area": "780580.0",
+        "Capital": "Ankara",
+        "Country": "Turkey",
+        "Population": "77804122",
+        "id": 225
+    },
+    {
+        "Area": "5128.0",
+        "Capital": "Port of Spain",
+        "Country": "Trinidad and Tobago",
+        "Population": "1228691",
+        "id": 226
+    },
+    {
+        "Area": "26.0",
+        "Capital": "Funafuti",
+        "Country": "Tuvalu",
+        "Population": "10472",
+        "id": 227
+    },
+    {
+        "Area": "35980.0",
+        "Capital": "Taipei",
+        "Country": "Taiwan",
+        "Population": "22894384",
+        "id": 228
+    },
+    {
+        "Area": "945087.0",
+        "Capital": "Dodoma",
+        "Country": "Tanzania",
+        "Population": "41892895",
+        "id": 229
+    },
+    {
+        "Area": "603700.0",
+        "Capital": "Kiev",
+        "Country": "Ukraine",
+        "Population": "45415596",
+        "id": 230
+    },
+    {
+        "Area": "236040.0",
+        "Capital": "Kampala",
+        "Country": "Uganda",
+        "Population": "33398682",
+        "id": 231
+    },
+    {
+        "Area": "0.0",
+        "Capital": "None",
+        "Country": "U.S. Minor Outlying Islands",
+        "Population": "0",
+        "id": 232
+    },
+    {
+        "Area": "9629091.0",
+        "Capital": "Washington",
+        "Country": "United States",
+        "Population": "310232863",
+        "id": 233
+    },
+    {
+        "Area": "176220.0",
+        "Capital": "Montevideo",
+        "Country": "Uruguay",
+        "Population": "3477000",
+        "id": 234
+    },
+    {
+        "Area": "447400.0",
+        "Capital": "Tashkent",
+        "Country": "Uzbekistan",
+        "Population": "27865738",
+        "id": 235
+    },
+    {
+        "Area": "0.44",
+        "Capital": "Vatican City",
+        "Country": "Vatican City",
+        "Population": "921",
+        "id": 236
+    },
+    {
+        "Area": "389.0",
+        "Capital": "Kingstown",
+        "Country": "Saint Vincent and the Grenadines",
+        "Population": "104217",
+        "id": 237
+    },
+    {
+        "Area": "912050.0",
+        "Capital": "Caracas",
+        "Country": "Venezuela",
+        "Population": "27223228",
+        "id": 238
+    },
+    {
+        "Area": "153.0",
+        "Capital": "Road Town",
+        "Country": "British Virgin Islands",
+        "Population": "21730",
+        "id": 239
+    },
+    {
+        "Area": "352.0",
+        "Capital": "Charlotte Amalie",
+        "Country": "U.S. Virgin Islands",
+        "Population": "108708",
+        "id": 240
+    },
+    {
+        "Area": "329560.0",
+        "Capital": "Hanoi",
+        "Country": "Vietnam",
+        "Population": "89571130",
+        "id": 241
+    },
+    {
+        "Area": "12200.0",
+        "Capital": "Port Vila",
+        "Country": "Vanuatu",
+        "Population": "221552",
+        "id": 242
+    },
+    {
+        "Area": "274.0",
+        "Capital": "Mata-Utu",
+        "Country": "Wallis and Futuna",
+        "Population": "16025",
+        "id": 243
+    },
+    {
+        "Area": "2944.0",
+        "Capital": "Apia",
+        "Country": "Samoa",
+        "Population": "192001",
+        "id": 244
+    },
+    {
+        "Area": "10908.0",
+        "Capital": "Pristina",
+        "Country": "Kosovo",
+        "Population": "1800000",
+        "id": 245
+    },
+    {
+        "Area": "527970.0",
+        "Capital": "Sanaa",
+        "Country": "Yemen",
+        "Population": "23495361",
+        "id": 246
+    },
+    {
+        "Area": "374.0",
+        "Capital": "Mamoudzou",
+        "Country": "Mayotte",
+        "Population": "159042",
+        "id": 247
+    },
+    {
+        "Area": "1219912.0",
+        "Capital": "Pretoria",
+        "Country": "South Africa",
+        "Population": "49000000",
+        "id": 248
+    },
+    {
+        "Area": "752614.0",
+        "Capital": "Lusaka",
+        "Country": "Zambia",
+        "Population": "13460305",
+        "id": 249
+    },
+    {
+        "Area": "390580.0",
+        "Capital": "Harare",
+        "Country": "Zimbabwe",
+        "Population": "11651858",
+        "id": 250
+    },
+    {
+        "Area": "1190123",
+        "Capital": "web socket",
+        "Country": "Testing add country",
+        "Population": "110220",
+        "id": 251
+    },
+    {
+        "Area": "12099876",
+        "Capital": "web socket",
+        "Country": "Testing edit country",
+        "Population": "123874123",
+        "id": 252
+    }
+]

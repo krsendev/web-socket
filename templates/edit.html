@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        overflow: hidden;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #ed8936 0%, #e53e3e 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+      }
+
+      .header h1 {
+        font-size: 2em;
+        margin-bottom: 10px;
+      }
+
+      .content {
+        padding: 30px;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #333;
+      }
+
+      input,
+      select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 14px;
+      }
+
+      input:focus,
+      select:focus {
+        outline: none;
+        border-color: #ed8936;
+        box-shadow: 0 0 5px rgba(237, 137, 54, 0.3);
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: bold;
+        text-decoration: none;
+        transition:
+          transform 0.2s,
+          opacity 0.2s;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+        opacity: 0.9;
+      }
+
+      .btn-warning {
+        background: #ed8936;
+        color: white;
+      }
+
+      .btn-secondary {
+        background: #a0aec0;
+        color: white;
+      }
+
+      .button-group {
+        display: flex;
+        gap: 10px;
+        margin-top: 20px;
+      }
+
+      .alert {
+        padding: 12px 20px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        animation: slideIn 0.3s ease;
+      }
+
+      .alert-error {
+        background: #fed7d7;
+        color: #742a2a;
+        border-left: 4px solid #f56565;
+      }
+
+      @keyframes slideIn {
+        from {
+          opacity: 0;
+          transform: translateY(-20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .info-id {
+        background: #edf2f7;
+        padding: 10px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        color: #4a5568;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Edit Country</h1>
+        <p>Update country information</p>
+      </div>
+
+      <div class="content">
+        {% with messages = get_flashed_messages(with_categories=true) %} {% if
+        messages %} {% for category, message in messages %}
+        <div class="alert alert-{{ category }}">{{ message }}</div>
+        {% endfor %} {% endif %} {% endwith %}
+
+        <div class="info-id"><strong>Id:</strong> {{ country.id }}</div>
+
+        <form method="POST">
+          <div class="form-group">
+            <label for="Country">Country Name:</label>
+            <input
+              type="text"
+              id="Country"
+              name="Country"
+              value="{{ country.countryName }}"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="Capital">Capital City:</label>
+            <input
+              type="text"
+              id="Capital"
+              name="Capital"
+              value="{{ country.capitalCity }}"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="Population">Population:</label>
+            <input
+              type="number"
+              id="Population"
+              name="Population"
+              value="{{ country.population }}"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="Area">Area (km²):</label>
+            <input
+              type="number"
+              id="Area"
+              name="Area"
+              value="{{ country.area }}"
+              required
+            />
+          </div>
+
+          <div class="button-group">
+            <button type="submit" class="btn btn-warning">Update</button>
+            <a href="{{ url_for('index') }}" class="btn btn-secondary">
+              Cancel
+            </a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
