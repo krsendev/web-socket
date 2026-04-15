@@ -17,9 +17,9 @@ def saveData():
         json.dump(countryData, file, indent=4)
 
 def findCountryId(countryId):
-    for i in countryData:
-        if i["id"] == countryId:
-            return i
+    for country in countryData:
+        if country["id"] == countryId:
+            return country
     return None
 
 @app.route('/')
@@ -27,12 +27,12 @@ def index():
     """Show all countries"""
     return render_template('index.html', countries=countryData)
 
+# create section
 @app.route('/add', methods=['GET', 'POST'])
 def addCountry():
     """Add new country"""
-    newCountryId = max([item["id"] for item in countryData], default=0) + 1
+    newCountryId = max([country["id"] for country in countryData], default=0) + 1
     if request.method == 'POST':
-        countryId = request.form.get('id', '').strip()
         countryName = request.form.get('Country', '').strip()
         capitalCity = request.form.get('Capital', '').strip()
         population = request.form.get('Population', '')
@@ -42,12 +42,6 @@ def addCountry():
         if not countryName or not capitalCity or not population or not area:
             flash('All fields must be filled out', 'error')
             return redirect(url_for('addCountry'))
-        
-        # Duplicate ID check
-        for i in countryData:
-            if i['id'] == countryId:
-                flash(f'Country with ID {countryId} already exists!', 'error')
-                return redirect(url_for('addCountry'))
         
         # Create
         newData = {
@@ -66,12 +60,13 @@ def addCountry():
     # GET request
     return render_template('create.html')
 
+# edit section
 @app.route('/edit/<int:id>', methods=['GET', 'POST'])
 def editCountry(id):
-    """Edit existing country data based on ID"""
-    findCountry = findCountryId(id)
+    """Edit existing country data based on Id"""
+    editCountryId = findCountryId(id)
     
-    if not findCountry:
+    if not editCountryId:
         flash('Country not found!', 'error')
         return redirect(url_for('index'))
     
@@ -79,42 +74,36 @@ def editCountry(id):
         # Get new data from form
         countryName = request.form.get('Country', '').strip()
         capitalCity = request.form.get('Capital', '').strip()
-        population = request.form.get('Population', '').strip()
-        area = request.form.get('Area', '').strip()
+        population = request.form.get('Population', '')
+        area = request.form.get('Area', '')
         
         # Validation
         if not countryName or not capitalCity or not population or not area:
             flash('All fields must be filled out', 'error')
             return redirect(url_for('edit', id=id))
         
-        # Duplicate ID check (excluding current record)
-        for i in countryData:
-            if i['id'] == id and i['id'] != id:
-                flash(f'Country with id {id} already exists!', 'error')
-                return redirect(url_for('edit', id=id))
-        
         # Update data
-        findCountry['Country'] = countryName
-        findCountry['Capital'] = capitalCity
-        findCountry['Population'] = population
-        findCountry['Area'] = area
+        editCountryId['Country'] = countryName
+        editCountryId['Capital'] = capitalCity
+        editCountryId['Population'] = population
+        editCountryId['Area'] = area
         saveData()
 
         flash(f'Country \'{countryName}\' successfully updated!', 'success')
         return redirect(url_for('index'))
     
     # GET request
-    return render_template('edit.html', country=findCountry)
+    return render_template('edit.html', editCountry=editCountryId)
 
-
+# delete section
 @app.route('/delete/<int:id>')
 def deleteCountry(id):
     """Delete country data based on ID"""
-    findCountry = findCountryId(id)
+    deleteCountryId = findCountryId(id)
     
-    if findCountry:
-        countryName = findCountry['Country']
-        countryData.remove(findCountry)
+    if deleteCountryId:
+        countryName = deleteCountryId['Country']
+        countryData.remove(deleteCountryId)
         saveData()
         flash(f'Country \'{countryName}\' deleted!', 'success')
     else:
@@ -122,9 +111,10 @@ def deleteCountry(id):
     
     return redirect(url_for('index'))
 
+# search section
 @app.route('/search')
 def searchCountries():
-    """Search for countries based on keyword in name or ID"""
+    """Search for countries based on keyword in name or id"""
     keyword = request.args.get('q', '').strip()
     
     if not keyword:
@@ -135,7 +125,7 @@ def searchCountries():
         if keyword.lower() in i['Country'].lower() or keyword in str(i['id']):
             results.append(i)
     
-    return render_template('index.html', countries=results, search_keyword=keyword)
+    return render_template('index.html', countries=results, searchKeyword=keyword)
 
 if __name__ == '__main__':
     print("=" * 50)

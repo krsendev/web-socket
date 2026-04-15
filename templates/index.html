@@ -13,7 +13,7 @@
 
       body {
         font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background: linear-gradient(135deg, #4988c4 0%, #0f2854 100%);
         min-height: 100vh;
         padding: 20px;
       }
@@ -28,7 +28,7 @@
       }
 
       .header {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background: #1c4d8d;
         color: white;
         padding: 30px;
         text-align: center;
@@ -72,22 +72,22 @@
       }
 
       .btn-primary {
-        background: #667eea;
+        background: #4988c4;
         color: white;
       }
 
       .btn-success {
-        background: #48bb78;
+        background: #22bb33;
         color: white;
       }
 
       .btn-warning {
-        background: #ed8936;
+        background: #f0ad4e;
         color: white;
       }
 
       .btn-danger {
-        background: #f56565;
+        background: #bb2124;
         color: white;
       }
 
@@ -105,7 +105,7 @@
 
       .search-form button {
         padding: 10px 15px;
-        background: #667eea;
+        background: #4988c4;
         color: white;
         border: none;
         border-radius: 8px;
@@ -231,11 +231,11 @@
             <input
               type="text"
               name="q"
-              placeholder="Search by name or ID"
-              value="{{ search_keyword if search_keyword else '' }}"
+              placeholder="Search by name or id"
+              value="{{ searchKeyword if searchKeyword else '' }}"
             />
             <button type="submit">Search</button>
-            {% if search_keyword %}
+            {% if searchKeyword %}
             <a href="{{ url_for('index') }}" class="btn">Reset</a>
             {% endif %}
           </form>

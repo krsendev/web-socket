@@ -13,7 +13,7 @@
 
       body {
         font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background: linear-gradient(135deg, #0f2854 0%, #0f2854 100%);
         min-height: 100vh;
         padding: 20px;
       }
@@ -28,7 +28,7 @@
       }
 
       .header {
-        background: linear-gradient(135deg, #ed8936 0%, #e53e3e 100%);
+        background: linear-gradient(135deg, #1c4d8d 0%, #4988c4 100%);
         color: white;
         padding: 30px;
         text-align: center;
@@ -66,7 +66,7 @@
       input:focus,
       select:focus {
         outline: none;
-        border-color: #ed8936;
+        border-color: #1c4d8d;
         box-shadow: 0 0 5px rgba(237, 137, 54, 0.3);
       }
 
@@ -90,12 +90,12 @@
       }
 
       .btn-warning {
-        background: #ed8936;
+        background: #f0ad4e;
         color: white;
       }
 
       .btn-secondary {
-        background: #a0aec0;
+        background: #bb2124;
         color: white;
       }
 
@@ -114,7 +114,7 @@
 
       .alert-error {
         background: #fed7d7;
-        color: #742a2a;
+        color: #bb2124;
         border-left: 4px solid #f56565;
       }
 
@@ -160,7 +160,7 @@
               type="text"
               id="Country"
               name="Country"
-              value="{{ country.countryName }}"
+              value="{{ editCountry.countryName }}"
               required
             />
           </div>
@@ -171,7 +171,7 @@
               type="text"
               id="Capital"
               name="Capital"
-              value="{{ country.capitalCity }}"
+              value="{{ editCountry.capitalCity }}"
               required
             />
           </div>
@@ -182,7 +182,7 @@
               type="number"
               id="Population"
               name="Population"
-              value="{{ country.population }}"
+              value="{{ editCountry.population }}"
               required
             />
           </div>
@@ -193,7 +193,7 @@
               type="number"
               id="Area"
               name="Area"
-              value="{{ country.area }}"
+              value="{{ editCountry.area }}"
               required
             />
           </div>
